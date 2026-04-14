@@ -6,6 +6,7 @@ Python port scanner (PoC) with banner grabbing and socket-based scanning.
 
 This is a simple Python port scanner built for learning and experimentation. It is intentionally kept minimal so beginners can understand how port scanning and basic banner grabbing work without getting overwhelmed by complex features. The goal is to demonstrate core networking concepts using Python’s socket module.
 
+Check out the [script](https://github.com/ctrl-sid2099/Python-Port-Scanner/blob/main/port_scanner.py) for more details.
 
 ## ⚙️ How It Works
 
